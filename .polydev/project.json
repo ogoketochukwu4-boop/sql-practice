@@ -1,0 +1,13 @@
+{
+  "name": "Project 2",
+  "templateId": "react_tailwind",
+  "devServerCommand": "npm run dev",
+  "scripts": {
+    "dev": "npm run dev"
+  },
+  "agent": {
+    "profile": "light",
+    "planApproval": true,
+    "askUser": true
+  }
+}
